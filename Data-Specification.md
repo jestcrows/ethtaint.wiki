@@ -30,6 +30,7 @@ A transaction.
 
 | Name | Primitive | Semantics | Description |
 | ---- | --------- | --------- | ----------- |
+| `block` | Ref | Block | Containing block. |
 | `hash` | Ref | TransactionHash | Identifier. |
 | `from` | Ref | Address | Source address. |
 | `to` | Ref | Address | Target address. |
