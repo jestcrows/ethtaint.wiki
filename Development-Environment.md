@@ -12,3 +12,5 @@ The ethtaint project uses this development environment.
 * An [`editorconfig`](https://github.com/editorconfig/editorconfig/wiki/EditorConfig-Properties) file for configuring text editors.
 
 # Services
+
+* [`GitHub`](https://github.com/) for project material hosting.
