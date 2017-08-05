@@ -64,3 +64,4 @@ A taint item. Spreads from source to all descendant transaction targets.
 | `source` | Ref | Address | Required | Source of taint. |
 | `recipients` | List of Ref | Address | Required | Recipients of taint. Excludes source. |
 | `addresses` | List of Ref | Address | Required | All tainted addresses. Includes source. |
+| `transactions` | List of Ref | Transaction | Required | Transactions that propagated taint. |
