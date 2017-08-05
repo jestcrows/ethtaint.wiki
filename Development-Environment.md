@@ -6,6 +6,8 @@ The ethtaint project uses this development environment.
 * [`EditorConfig`](http://editorconfig.org/) for text editor configuration.
 * [`AVA`](https://github.com/avajs/ava) for unit testing.
 
+**Possible**
+
 # Items
 
 * A [`gitattributes`](https://git-scm.com/docs/gitattributes) file for configuring git behavior.
