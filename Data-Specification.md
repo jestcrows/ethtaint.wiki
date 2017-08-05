@@ -51,3 +51,15 @@ A block. Contains transactions.
 | Name | Primitive | Semantics | Presence | Description |
 | ---- | --------- | --------- | -------- | ----------- |
 | `transactions` | List of Ref | Transaction | Required | Contained transactions. |
+
+# Taint
+
+A taint item. Spreads from source to all descendant transaction targets.
+
+**Attributes**
+
+| Name | Primitive | Semantics | Presence | Description |
+| ---- | --------- | --------- | -------- | ----------- |
+| `source` | Ref | Address | Required | Source of taint. |
+| `recipients` | List of Ref | Address | Required | Recipients of taint. Excludes source. |
+| `addresses` | List of Ref | Address | Required | All tainted addresses. Includes source. |
