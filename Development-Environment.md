@@ -8,6 +8,8 @@ The ethtaint project uses this development environment.
 
 **Possible**
 
+* [JSHint](http://jshint.com/) for code linting.
+
 # Items
 
 * A [`gitattributes`](https://git-scm.com/docs/gitattributes) file for configuring git behavior.
