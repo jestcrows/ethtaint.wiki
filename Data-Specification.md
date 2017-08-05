@@ -19,6 +19,12 @@ An amount of ETH. Stored in unit of account wei.
 
 An address. Can participate in transactions.
 
+**Attributes**
+
+| Name | Primitive | Semantics | Presence | Description |
+| ---- | --------- | --------- | -------- | ----------- |
+| `taint` | List of Ref | Taint | Optional | All collected taint. |
+
 # TransactionHash
 
 Hash of a transaction. Serves as a transaction identifier.
