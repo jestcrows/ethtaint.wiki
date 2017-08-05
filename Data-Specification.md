@@ -21,3 +21,13 @@ An address. Can participate in transactions.
 # Transaction Hash
 
 Hash of a transaction. Serves as a transaction identifier.
+
+# Transaction
+
+A transaction.
+
+**Attributes**
+
+| Name | Primitive | Semantics | Description |
+| ---- | --------- | --------- | ----------- |
+| hash | Ref | TransactionHash | Identifier. |
