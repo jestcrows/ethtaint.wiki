@@ -9,6 +9,7 @@ Possible future directions for ethtaint.
 * JavaScript Standard Style compliance badge on GitHub.
 * Automatic unit tests on commit.
 * Automatic JavaScript Standard Style check on commit.
+* Protect objects from changes by library users.
 
 # Complete
 
