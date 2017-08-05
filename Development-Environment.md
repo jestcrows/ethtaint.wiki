@@ -23,6 +23,7 @@ The ethtaint project uses this development environment.
 
 **Possible**
 
+* Commit message format check.
 * Style check with JavaScript Standard Style.
 * Linting with JSHint.
 * Linting with ESLint.
