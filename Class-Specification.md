@@ -5,4 +5,4 @@ The ethtaint program uses these classes.
 | Name | Description |
 | ---- | ----------- |
 | Transaction | A transaction. |
-| Block | A block. Contains transaction. |
+| Block | A block. Contains transactions. |
