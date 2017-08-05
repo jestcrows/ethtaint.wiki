@@ -23,6 +23,8 @@ The ethtaint project uses this development environment.
 
 **Possible**
 
+* Linting with JSHint.
+
 # Services
 
 * [`GitHub`](https://github.com/) for project material hosting.
