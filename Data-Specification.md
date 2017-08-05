@@ -1,4 +1,4 @@
-The ethtaint program uses these classes.
+The ethtaint program uses this data.
 
 # Summary
 
