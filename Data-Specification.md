@@ -9,3 +9,7 @@ The ethtaint program uses this data.
 | Transaction Hash | Serves as a transaction identifier. |
 | Transaction | A transaction. |
 | Block | A block. Contains transactions. |
+
+# Amount
+
+An amount of ETH. Stored in unit of account wei.
