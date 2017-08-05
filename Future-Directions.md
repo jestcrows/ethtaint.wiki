@@ -5,3 +5,4 @@ Possible future directions for ethtaint.
 * Ethereum block chain information from local node.
 * Unit tests.
 * Generate docs from JSDoc comments.
+* Unit testing badge on GitHub.
