@@ -9,6 +9,7 @@ The ethtaint project uses this development environment.
 **Possible**
 
 * [JSHint](http://jshint.com/) for code linting.
+* [ESLint](http://eslint.org/) for code linting.
 
 # Items
 
