@@ -41,3 +41,13 @@ A transaction.
 | `hash` | Ref | TransactionHash | | Identifier. |
 | `from` | Ref | Address | | Source address. |
 | `to` | Ref | Address | | Target address. |
+
+# Block
+
+A block. Contains transactions.
+
+**Attributes**
+
+| Name | Primitive | Semantics | Presence | Description |
+| ---- | --------- | --------- | -------- | ----------- |
+| `transactions` | List of Ref | Transaction | Required | Contained transactions. |
