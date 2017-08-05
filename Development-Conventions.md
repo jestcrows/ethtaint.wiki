@@ -1,0 +1,1 @@
+The ethtaint project uses these development conventions.
