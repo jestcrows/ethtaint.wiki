@@ -6,3 +6,4 @@ Possible future directions for ethtaint.
 * Unit tests.
 * Generate docs from JSDoc comments.
 * Unit testing badge on GitHub.
+* Comment coverage badge on GitHub.
