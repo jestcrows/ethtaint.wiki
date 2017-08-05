@@ -8,6 +8,7 @@ Possible future directions for ethtaint.
 * Comment coverage badge on GitHub.
 * JavaScript Standard Style compliance badge on GitHub.
 * Automatic unit tests on commit.
+* Automatic JavaScript Standard Style check on commit.
 
 # Complete
 
