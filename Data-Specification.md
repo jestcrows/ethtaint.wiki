@@ -13,3 +13,7 @@ The ethtaint program uses this data.
 # Amount
 
 An amount of ETH. Stored in unit of account wei.
+
+# Address
+
+An address. Can participate in transactions.
