@@ -21,6 +21,8 @@ The ethtaint project uses this development environment.
 
 * AVA unit testing.
 
+**Possible**
+
 # Services
 
 * [`GitHub`](https://github.com/) for project material hosting.
