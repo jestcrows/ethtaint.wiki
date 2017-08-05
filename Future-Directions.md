@@ -7,3 +7,4 @@ Possible future directions for ethtaint.
 * Generate docs from JSDoc comments.
 * Unit testing badge on GitHub.
 * Comment coverage badge on GitHub.
+* JavaScript Standard Style compliance badge on GitHub.
