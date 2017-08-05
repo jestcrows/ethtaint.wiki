@@ -19,6 +19,8 @@ The ethtaint project uses this development environment.
 
 # Precommit Hooks
 
+* AVA unit testing.
+
 # Services
 
 * [`GitHub`](https://github.com/) for project material hosting.
