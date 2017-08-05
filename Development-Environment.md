@@ -10,3 +10,5 @@ The ethtaint project uses this development environment.
 * A [`gitattributes`](https://git-scm.com/docs/gitattributes) file for configuring git behavior.
 * A [`gitignore`](https://git-scm.com/docs/gitignore) file for excluding material from git.
 * An [`editorconfig`](https://github.com/editorconfig/editorconfig/wiki/EditorConfig-Properties) file for configuring text editors.
+
+# Services
