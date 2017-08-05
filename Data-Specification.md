@@ -4,6 +4,7 @@ The ethtaint program uses this data.
 
 | Name | Description |
 | ---- | ----------- |
+| Amount | Stored in unit of account wei. |
 | Address | An address. Can participate in transactions. |
 | Transaction Hash | Serves as a transaction identifier. |
 | Transaction | A transaction. |
