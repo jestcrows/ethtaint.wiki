@@ -9,7 +9,7 @@ The ethtaint program uses this data.
 | TransactionHash | Serves as a transaction identifier. |
 | Transaction | A transaction. |
 | Block | A block. Contains transactions. |
-| Taint | A taint item. Spreads from source to all direct and indirect transaction targets. |
+| Taint | A taint item. Spreads from source to all descendant transaction targets. |
 
 # Amount
 
