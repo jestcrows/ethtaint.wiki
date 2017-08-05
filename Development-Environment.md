@@ -24,6 +24,7 @@ The ethtaint project uses this development environment.
 **Possible**
 
 * Linting with JSHint.
+* Linting with ESLint.
 
 # Services
 
