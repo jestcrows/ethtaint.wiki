@@ -17,3 +17,7 @@ An amount of ETH. Stored in unit of account wei.
 # Address
 
 An address. Can participate in transactions.
+
+# Transaction Hash
+
+Hash of a transaction. Serves as a transaction identifier.
