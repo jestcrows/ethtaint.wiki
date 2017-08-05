@@ -4,3 +4,4 @@ The ethtaint program uses these classes.
 
 | Name | Description |
 | ---- | ----------- |
+| Transaction | A transaction. |
