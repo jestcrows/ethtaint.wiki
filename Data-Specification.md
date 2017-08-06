@@ -25,6 +25,7 @@ An address. Can participate in transactions.
 | ---- | --------- | --------- | -------- | ----------- |
 | `hex` | String | Ethereum address. | Required | Hexadecimal representation. |
 | `taints` | List of Ref | Taint | Optional | All collected taint. |
+| `tainted` | Boolean | | Required | Has any taint. |
 
 # TransactionHash
 
