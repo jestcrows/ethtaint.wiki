@@ -19,7 +19,7 @@ The ethtaint project uses this development environment.
 
 # Precommit Hooks
 
-* AVA unit testing.
+* Unit testing with AVA.
 
 **Possible**
 
