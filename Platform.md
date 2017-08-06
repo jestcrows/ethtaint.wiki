@@ -11,3 +11,4 @@ The ethtaint project targets this platform.
 
 * [`bignumber.js`](https://mikemcl.github.io/bignumber.js/) for correct handling of financial values.
 * [`ethereum-address`](https://github.com/cilphex/ethereum-address) for Ethereum address string validation.
+* [`config`](https://github.com/lorenwest/node-config) for configuration handling.
