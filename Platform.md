@@ -6,5 +6,7 @@ The ethtaint project targets this platform.
 
 # Libraries
 
+**npm modules**
+
 * [`bignumber.js`](https://mikemcl.github.io/bignumber.js/) for correct handling of financial values.
-* [`ethereum-address`](https://github.com/cilphex/ethereum-address) npm module for Ethereum address string validation.
+* [`ethereum-address`](https://github.com/cilphex/ethereum-address) for Ethereum address string validation.
