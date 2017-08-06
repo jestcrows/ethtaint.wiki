@@ -10,6 +10,7 @@ Possible future directions for ethtaint.
 * Automatic unit tests on commit.
 * Automatic JavaScript Standard Style check on commit.
 * Protect objects from changes by library users.
+* Validate Ethereum transaction hash format.
 
 # Complete
 
