@@ -13,3 +13,4 @@ The ethtaint project targets this platform.
 * [`ethereum-address`](https://github.com/cilphex/ethereum-address) for Ethereum address string validation.
 * [`config`](https://github.com/lorenwest/node-config) for configuration handling.
 * [`request`](https://github.com/request/request) for web communication.
+* [`request-promise-native`](https://github.com/request/request-promise-native) for promise based web communication.
