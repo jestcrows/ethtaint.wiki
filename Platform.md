@@ -5,3 +5,5 @@ The ethtaint project targets this platform.
 * [`npm`](https://docs.npmjs.com/)` 5.3.0` as the package manager.
 
 # Libraries
+
+* [`bignumber.js`](https://mikemcl.github.io/bignumber.js/) for correct handling of financial values.
