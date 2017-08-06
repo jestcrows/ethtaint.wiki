@@ -43,6 +43,7 @@ A transaction.
 | `from` | Ref | Address | | Source address. |
 | `to` | Ref | Address | | Target address. |
 | `amount` | Ref | Amount | Required | Amount transferred. |
+| `taint` | List of Ref | Taint | Required | Propagated taint. |
 
 # Block
 
