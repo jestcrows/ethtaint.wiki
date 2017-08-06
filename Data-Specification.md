@@ -45,6 +45,7 @@ A transaction.
 | `to` | Ref | Address | | Target address. |
 | `amount` | Ref | Amount | Required | Amount transferred. |
 | `taints` | List of Ref | Taint | Required | Propagated taint. |
+| `tainted` | Boolean | | Required | Propagated any taint. |
 
 # Block
 
