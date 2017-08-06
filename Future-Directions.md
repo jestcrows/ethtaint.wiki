@@ -11,6 +11,7 @@ Possible future directions for ethtaint.
 * Automatic JavaScript Standard Style check on commit.
 * Protect objects from changes by library users.
 * Validate Ethereum transaction hash format.
+* Start taint at a specified block.
 
 # Complete
 
