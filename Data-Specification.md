@@ -53,7 +53,7 @@ A block. Contains transactions.
 | Name | Primitive | Semantics | Presence | Description |
 | ---- | --------- | --------- | -------- | ----------- |
 | `number` | Number | Integer | Required | Block number. |
-| `transactions` | List of Ref | Transaction | Required | Contained transactions. |
+| `transactions` | List of Ref | Transaction | Required | Contained taint-propagating transactions. |
 
 # Taint
 
