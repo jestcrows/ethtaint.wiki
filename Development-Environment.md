@@ -20,6 +20,7 @@ The ethtaint project uses this development environment.
 # Precommit Hooks
 
 * Unit testing with AVA.
+* Documentation build with JSDoc.
 
 **Possible**
 
@@ -27,7 +28,6 @@ The ethtaint project uses this development environment.
 * Style check with JavaScript Standard Style.
 * Linting with JSHint.
 * Linting with ESLint.
-* Documentation build with JSDoc.
 
 # Services
 
