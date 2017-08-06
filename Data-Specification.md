@@ -42,6 +42,7 @@ A transaction.
 | `hash` | Ref | TransactionHash | | Identifier. |
 | `from` | Ref | Address | | Source address. |
 | `to` | Ref | Address | | Target address. |
+| `amount` | Ref | Amount | Required | Amount transferred. |
 
 # Block
 
