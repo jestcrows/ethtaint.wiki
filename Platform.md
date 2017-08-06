@@ -3,3 +3,5 @@ The ethtaint project targets this platform.
 * [`ECMAScript 2017 (ES8)`](https://www.ecma-international.org/ecma-262/8.0/index.html) as the implementation language.
 * [`Node.js 8.2.1`](https://nodejs.org/docs/v8.2.1/api/) as the execution environment.
 * [`npm`](https://docs.npmjs.com/)` 5.3.0` as the package manager.
+
+# Libraries
