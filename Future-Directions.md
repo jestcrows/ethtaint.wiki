@@ -13,6 +13,7 @@ Possible future directions for ethtaint.
 * Validate Ethereum transaction hash format.
 * Start taint at a specified block.
 * Possibly parse json asynchronously.
+* Mockups for robust testing of network code.
 
 # Complete
 
