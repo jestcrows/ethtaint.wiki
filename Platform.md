@@ -10,8 +10,8 @@ The ethtaint project targets this platform.
 **npm modules**
 
 * [`bignumber.js`](https://mikemcl.github.io/bignumber.js/) for correct handling of financial values.
-* [`ethereum-address`](https://github.com/cilphex/ethereum-address) for Ethereum address string validation.
 * [`config`](https://github.com/lorenwest/node-config) for configuration handling.
+* [`ethereum-address`](https://github.com/cilphex/ethereum-address) for Ethereum address string validation.
+* [`project-version`](https://github.com/simonepri/project-version) for accessing the ethtaint version.
 * [`request`](https://github.com/request/request) for web communication.
 * [`request-promise-native`](https://github.com/request/request-promise-native) for promise based web communication.
-* [`project-version`](https://github.com/simonepri/project-version) for accessing the ethtaint version.
