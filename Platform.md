@@ -9,6 +9,7 @@ The ethtaint project targets this platform.
 
 **General**
 
+* [`jQuery`](http://api.jquery.com/) for easy interfacing with browser technologies.
 * [`socket.io`](https://socket.io/docs/) for communication between local web server and web interface.
 
 **npm modules**
