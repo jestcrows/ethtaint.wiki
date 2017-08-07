@@ -18,6 +18,7 @@ Possible future directions for ethtaint.
 * Configurable transactions acquisition page size.
 * Exclude addresses from tracing.
 * Retry web requests for better reliability.
+* Ability to persist traces to disk.
 
 # Complete
 
