@@ -17,6 +17,7 @@ Possible future directions for ethtaint.
 * Configurable rate limiting.
 * Configurable transactions acquisition page size.
 * Exclude addresses from tracing.
+* Retry web requests for better reliability.
 
 # Complete
 
