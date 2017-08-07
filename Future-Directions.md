@@ -15,6 +15,7 @@ Possible future directions for ethtaint.
 * Possibly parse json asynchronously.
 * Mockups for robust testing of network code.
 * Configurable rate limiting.
+* Configurable transactions acquisition page size.
 
 # Complete
 
