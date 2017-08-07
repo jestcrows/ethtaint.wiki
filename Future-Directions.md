@@ -14,6 +14,7 @@ Possible future directions for ethtaint.
 * Start taint at a specified block.
 * Possibly parse json asynchronously.
 * Mockups for robust testing of network code.
+* Configurable rate limiting.
 
 # Complete
 
