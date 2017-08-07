@@ -9,6 +9,8 @@ The ethtaint project targets this platform.
 
 **General**
 
+* [`socket.io`](https://socket.io/docs/) for communication between local web server and web interface.
+
 **npm modules**
 
 * [`bignumber.js`](https://mikemcl.github.io/bignumber.js/) for correct handling of financial values.
