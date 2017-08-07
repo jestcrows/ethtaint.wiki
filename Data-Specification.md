@@ -24,7 +24,8 @@ An address. Can participate in transactions.
 | Name | Primitive | Semantics | Presence | Description |
 | ---- | --------- | --------- | -------- | ----------- |
 | `hex` | String | Ethereum address. | Required | Hexadecimal representation. |
-| `taint` | List of Ref | Taint | Optional | All collected taint. |
+| `taints` | List of Ref | Taint | Optional | All collected taint. |
+| `tainted` | Boolean | | Required | Has any taint. |
 
 # TransactionHash
 
@@ -43,6 +44,8 @@ A transaction.
 | `from` | Ref | Address | | Source address. |
 | `to` | Ref | Address | | Target address. |
 | `amount` | Ref | Amount | Required | Amount transferred. |
+| `taints` | List of Ref | Taint | Required | Propagated taint. |
+| `tainted` | Boolean | | Required | Propagated any taint. |
 
 # Block
 

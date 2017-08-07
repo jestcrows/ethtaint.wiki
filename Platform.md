@@ -7,7 +7,21 @@ The ethtaint project targets this platform.
 
 # Libraries
 
+**General**
+
+* [`jQuery`](http://api.jquery.com/) for easy interfacing with browser technologies.
+* [`socket.io`](https://socket.io/docs/) for communication between local web server and web interface.
+
 **npm modules**
 
 * [`bignumber.js`](https://mikemcl.github.io/bignumber.js/) for correct handling of financial values.
+* [`bottleneck`](https://github.com/SGrondin/bottleneck) for rate limiting.
+* [`commander`](https://github.com/tj/commander.js) for command line arguments handling.
+* [`config`](https://github.com/lorenwest/node-config) for configuration handling.
 * [`ethereum-address`](https://github.com/cilphex/ethereum-address) for Ethereum address string validation.
+* [`express`](http://expressjs.com/) as a simple local web server.
+* [`log-update`](https://github.com/sindresorhus/log-update) for pinned terminal output.
+* [`mkdirp`](https://github.com/substack/node-mkdirp) for descendant directory creation.
+* [`project-version`](https://github.com/simonepri/project-version) for accessing the ethtaint version.
+* [`request`](https://github.com/request/request) for web communication.
+* [`request-promise-native`](https://github.com/request/request-promise-native) for promise based web communication.
