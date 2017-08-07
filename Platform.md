@@ -14,6 +14,7 @@ The ethtaint project targets this platform.
 * [`commander`](https://github.com/tj/commander.js) for command line arguments handling.
 * [`config`](https://github.com/lorenwest/node-config) for configuration handling.
 * [`ethereum-address`](https://github.com/cilphex/ethereum-address) for Ethereum address string validation.
+* [`log-update`](https://github.com/sindresorhus/log-update) for pinned terminal output.
 * [`project-version`](https://github.com/simonepri/project-version) for accessing the ethtaint version.
 * [`request`](https://github.com/request/request) for web communication.
 * [`request-promise-native`](https://github.com/request/request-promise-native) for promise based web communication.
