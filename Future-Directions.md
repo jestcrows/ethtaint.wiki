@@ -20,7 +20,7 @@ Possible future directions for ethtaint.
 * Retry web requests for better reliability.
 * Ability to persist traces to disk.
 * Ability to continue persisted traces.
-* Only cached tainted items to reduce memory usage.
+* Only cache tainted items to reduce memory usage.
 
 # Complete
 
