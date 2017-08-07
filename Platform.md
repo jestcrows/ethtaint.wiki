@@ -7,6 +7,8 @@ The ethtaint project targets this platform.
 
 # Libraries
 
+**General**
+
 **npm modules**
 
 * [`bignumber.js`](https://mikemcl.github.io/bignumber.js/) for correct handling of financial values.
