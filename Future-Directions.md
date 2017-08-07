@@ -16,6 +16,7 @@ Possible future directions for ethtaint.
 * Mockups for robust testing of network code.
 * Configurable rate limiting.
 * Configurable transactions acquisition page size.
+* Exclude addresses from tracing.
 
 # Complete
 
