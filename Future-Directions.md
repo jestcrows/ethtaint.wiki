@@ -19,6 +19,7 @@ Possible future directions for ethtaint.
 * Exclude addresses from tracing.
 * Retry web requests for better reliability.
 * Ability to persist traces to disk.
+* Ability to continue persisted traces.
 
 # Complete
 
