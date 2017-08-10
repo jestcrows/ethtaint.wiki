@@ -15,7 +15,6 @@ Possible future directions for ethtaint.
 * Configurable transactions acquisition page size.
 * Exclude addresses from tracing.
 * Retry web requests for better reliability.
-* Ability to continue persisted traces.
 * Only cache tainted items to reduce memory usage.
 
 # Complete
@@ -25,3 +24,4 @@ Possible future directions for ethtaint.
 * Automatic unit tests on commit.
 * Start taint at a specified block.
 * Ability to persist traces to disk.
+* Ability to continue persisted traces.
