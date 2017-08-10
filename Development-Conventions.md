@@ -4,3 +4,4 @@ The ethtaint project uses these development conventions.
 * Commit messages comply with [The seven rules of a great Git commit message](https://chris.beams.io/posts/git-commit/).
 * Code style conforms to [JavaScript Standard Style](https://standardjs.com/).
 * Code is annotated using [JSDoc 3](http://usejsdoc.org/).
+* Unit tests are written for [AVA](https://github.com/avajs/ava).
