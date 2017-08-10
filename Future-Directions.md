@@ -6,7 +6,6 @@ Possible future directions for ethtaint.
 * Unit testing badge on GitHub.
 * Comment coverage badge on GitHub.
 * JavaScript Standard Style compliance badge on GitHub.
-* Automatic unit tests on commit.
 * Automatic JavaScript Standard Style check on commit.
 * Protect objects from changes by library users.
 * Validate Ethereum transaction hash format.
@@ -25,3 +24,4 @@ Possible future directions for ethtaint.
 
 * Unit tests.
 * Generate docs from JSDoc comments.
+* Automatic unit tests on commit.
