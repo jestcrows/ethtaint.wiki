@@ -16,6 +16,7 @@ Possible future directions for ethtaint.
 * Exclude addresses from tracing.
 * Retry web requests for better reliability.
 * Only cache tainted items to reduce memory usage.
+* Benchmark memory usage.
 
 # Complete
 
